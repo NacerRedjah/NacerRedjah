@@ -1,251 +1,70 @@
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,docker,ansible,prometheus,python,java" />
-
 # Nacer Redjah
 
-### 🇫🇷 Étudiant en informatique — DevOps, Infrastructure Cloud & Cybersécurité
-### 🇬🇧 Computer Science Student — DevOps, Cloud Infrastructure & Cybersecurity
+### Systems & Networks · Cloud · DevOps
 
-<br>
+**Linux · Virtualization · Automation · CI/CD · Infrastructure**
 
-<a href="#version-francaise">
-  <img src="https://img.shields.io/badge/🇫🇷_Lire_en_Français-1F4E78?style=for-the-badge" />
-</a>
-&nbsp;&nbsp;
-<a href="#english-version">
-  <img src="https://img.shields.io/badge/🇬🇧_Read_in_English-2C5AA0?style=for-the-badge" />
-</a>
-
-<br><br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-3DDC97?style=flat-square&logo=netlify&logoColor=white)](https://nacer-redjah-portfolio.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nacer-redjah)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nacer.rdj@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nacer-redjah) · [GitHub](https://github.com/NacerRedjah) · [Email](mailto:nacer.rdj@gmail.com)
 
 </div>
 
 ---
 
-<br>
+### About me
 
-<a id="version-francaise"></a>
+I'm a **Master's student in Systems, Networks & Security** at **Université Claude Bernard Lyon 1**, France, with a background in software engineering.
 
-# 🇫🇷 Version Française
+I enjoy working at the intersection of **Linux systems, network infrastructure, virtualization, automation and application delivery**. My experience combines developing a business application in an IT department with hands-on projects involving **Proxmox VE, Python, Docker and GitLab CI/CD**.
 
-<div align="center">
+🎯 **Currently looking for an internship in France** focused on Systems & Networks, IT Infrastructure, Cloud or DevOps. I'm open to a part-time internship during the academic year or a full-time internship starting in **June/July 2027**, subject to university arrangements.
 
-**Disponible pour une alternance dès septembre 2026**
-Lyon · Paris/IDF · Grenoble · Toulouse — 12 mois, rythme 2 sem. entreprise / 2 sem. école
+### Technical toolbox
 
-</div>
+| Area | Technologies & concepts |
+| --- | --- |
+| **Systems & networking** | Linux (Debian/Ubuntu), Windows Server, TCP/IP, VLAN, routing, DNS, DHCP, SSH, Active Directory |
+| **Virtualization & infrastructure** | Proxmox VE, VMware, virtual machines, high-availability concepts, Ceph |
+| **Automation & DevOps** | Python, Bash, Ansible, Docker, Git, GitLab CI/CD |
+| **Monitoring & operations** | Prometheus, Grafana, Alertmanager, metrics and alerting |
+| **Development & databases** | Java, Java EE, JSF, Node.js, Express, REST APIs, SQL Server, PostgreSQL |
+| **Additional tools & foundations** | Nginx, Apache, Postman, SonarQube, Spring Boot; foundational exposure to AWS and Kubernetes |
 
-<br>
+### Selected projects
 
-## Profil
+**1. Proxmox virtualization cluster — 3 virtualized nodes**  
+Designed a multi-node Proxmox VE lab using nested virtualization. Worked on Linux VM creation and administration, **Python automation and monitoring**, live-migration tests and Ceph storage concepts.  
+`Proxmox VE` `Linux` `Python` `Ceph`
 
-Étudiant en Master Informatique à l'Université Claude Bernard Lyon 1, orienté
-systèmes, réseaux, automatisation, supervision et cybersécurité. Je m'intéresse à
-l'infrastructure as code, la haute disponibilité et la fiabilisation des environnements
-techniques.
+**2. Automated CI/CD pipeline & Linux deployment**  
+Built the **GitLab CI/CD pipeline** for a collaborative Node.js application, covering **unit, API and integration tests**, Docker image building and **automated deployment to a Linux VM**. Also contributed to the Dockerfile, REST API and front-end within a team of six.  
+`GitLab CI/CD` `Docker` `Linux` `Node.js` `PostgreSQL`
 
-## Stack technique
+**3. Cyber-risk research — Big Data & AI**  
+Conducted a supervised university research project associated with **Lyon 1 and LIRIS**: reviewed and classified **28 scientific papers**, compared the AI approaches and datasets described in the literature, and produced a state-of-the-art report and an oral presentation.  
+`Cybersecurity` `Scientific literature review` `AI` `Big Data`
 
-**Compétences pratiquées**
+**4. OpsLab — personal infrastructure lab (in progress)**  
+Building a local environment to strengthen practical skills in **Linux administration, container networking, Kubernetes, automation and observability**. Features will be documented here **as they are completed and tested**.  
+`Linux` `Docker` `Kubernetes` `Ansible` `Prometheus` `Grafana`
 
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,ansible,git,gitlab,prometheus,grafana,python,java,postgresql" />
+### Professional experience
 
-`Proxmox` `Active Directory` `GitLab CI/CD` `Alertmanager`
+**IT Development Intern — Air Algérie, IT Department** · Feb–Jun 2024  
+Contributed to a business application for **purchasing, suppliers, stock and order management**. Developed Java EE/JSF features, designed relational data structures and SQL queries in SQL Server, and worked with Payara, Git and functional testing in a small team.
 
-**Notions / exposition académique**
+### Languages & learning
 
-`Kubernetes` `Azure` `OpenStack` `Terraform` `IAM` `SIEM/EDR`
-
-**Réseaux**
-
-`TCP/IP` `IPv4/IPv6` `VLAN` `LAN/WAN` `Segmentation réseau`
-
-## Projets
-
-### 🔹 Infrastructure Cloud Proxmox & Automatisation
-*Projet académique encadré — USTHB*
-
-Conception d'un cluster Proxmox haute disponibilité sur 3 nœuds, avec migration à
-chaud, provisioning automatisé de machines virtuelles via Ansible, supervision des
-métriques et alerting.
-
-**Stack :** Proxmox · Ansible · Prometheus · Grafana · Alertmanager · Linux · Bash
-**Résultats :** 3 nœuds HA · provisioning automatisé validé sur un lot de 5 VM  · live migration validée sans perte de paquets
-**Documentation :** [compte-rendu de projet (PDF)](docs/rapport-projet-proxmox.pdf)
-
-### 🔹 Application Web Collaborative avec CI/CD
-*Projet transversal — UCBL, équipe de 6*
-
-Backend Node.js/Express, authentification, base PostgreSQL, conteneurisation Docker,
-tests automatisés, pipeline GitLab CI/CD et déploiement sur VM.
-
-**Stack :** Node.js · Express · PostgreSQL · Docker · GitLab CI/CD · Nginx · SonarQube
-**Résultats :** 6 personnes en équipe · pipeline CI/CD opérationnel · déploiement automatisé sur VM
-**Documentation :** [présentation du projet (PDF)](docs/presentation-projet-web.pdf)
-
-### 🔹 Analyse de Risques Cyber avec IA et Big Data
-*Projet de recherche — UCBL*
-
-Étude combinant Big Data et IA générative pour
-l'analyse de menaces cyber, en évoluant d'une approche réactive vers une démarche
-proactive de détection et d'aide à la décision.
-
-**Stack :** Python · RAG · LLM · Big Data
-**Documentation :** [revue de littérature, ma contribution (PDF)](docs/revue-litterature-ia-cyber.pdf)
-
-> Mes projets personnels et expérimentations en cours sont versionnés au fil du temps
-> sur ce profil GitHub.
-
-## Expérience
-
-### Stage de fin d'études — Système de gestion d'approvisionnement
-**Air Algérie (DSI) · Février 2024 – Juin 2024**
-
-Conception et développement d'une application interne de gestion d'approvisionnement,
-de l'analyse des besoins métier jusqu'au déploiement et à la validation avec l'équipe IT.
-
-- Analyse & conception : recueil des besoins métier, conception de l'application
-- Développement full-stack : backend Java EE/JSF sur serveur Payara, base SQL Server
-- Build & intégration : automatisation du build avec Maven, premiers éléments de
-  pipeline d'intégration ; une partie du déploiement restait manuelle
-- Versioning : Git pour la gestion de version de l'équipe
-- Suivi : documentation technique, tests, corrections et validation avec l'équipe IT
-
-`Java EE` `JSF` `Maven` `Payara` `SQL Server` `Git`
-
-**Documentation :** [rapport de stage complet (PDF)](docs/rapport-stage-air-algerie.pdf)
-
-## Parcours académique
-
-| Période | Formation | Établissement |
-|---|---|---|
-| 2026 → 2027 | Master 2 — admission en cours (Systèmes, Réseaux, Sécurité) | Université Claude Bernard Lyon 1 |
-| 2025 – 2026 | Master 1 Informatique | Université Claude Bernard Lyon 1 |
-| 2024 – 2025 | Master 1 Réseaux et Systèmes Distribués | USTHB |
-| 2021 – 2024 | Licence Ingénierie des Systèmes d'Information et Logiciels | USTHB |
-
-*Le Master 1 Réseaux (USTHB) a été suivi avant mon arrivée à Lyon 1 ; le Master 1
-Informatique à Lyon 1 a permis une transition vers le système universitaire français
-avant la poursuite en Master 2.*
-
-<br>
+- **Languages:** French (fluent), English (C1 — EF SET), Spanish (intermediate)
+- **Networking:** CCNA 1 completed; CCNA 2 in progress
+- **English assessment:** TOEIC preparation in progress
 
 ---
 
-<br>
-
-<a id="english-version"></a>
-
-# 🇬🇧 English Version
-
 <div align="center">
 
-**Open to a work-study program (alternance) from September 2026**
-Lyon · Paris area · Grenoble · Toulouse — 12 months, 2 weeks company / 2 weeks school
-
-</div>
-
-<br>
-
-## Profile
-
-Computer Science Master's student at Université Claude Bernard Lyon 1, focused on
-systems, networks, automation, monitoring and cybersecurity. I'm interested in
-infrastructure as code, high availability and making technical environments reliable.
-
-## Tech Stack
-
-**Hands-on skills**
-
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,ansible,git,gitlab,prometheus,grafana,python,java,postgresql" />
-
-`Proxmox` `Active Directory` `GitLab CI/CD` `Alertmanager`
-
-**Familiar with / academic exposure**
-
-`Kubernetes` `Azure` `OpenStack` `Terraform` `IAM` `SIEM/EDR`
-
-**Networking**
-
-`TCP/IP` `IPv4/IPv6` `VLAN` `LAN/WAN` `Network segmentation`
-
-## Projects
-
-### 🔹 Proxmox Cloud Infrastructure & Automation
-*Supervised academic project — USTHB*
-
-Designed a 3-node high-availability Proxmox cluster with live migration, automated VM provisioning with Ansible, metrics monitoring and alerting.
-
-**Stack:** Proxmox · Ansible · Prometheus · Grafana · Alertmanager · Linux · Bash
-**Results:** 3 HA nodes · Automated provisioning validated on a batch of 5 VMs. · Live migration validated without packet loss.
-**Documentation:** [project report (PDF)](docs/rapport-projet-proxmox.pdf)
-
-### 🔹 Collaborative Web App with CI/CD
-*Cross-curricular project — UCBL, team of 6*
-
-Node.js/Express backend, authentication, PostgreSQL database, Docker
-containerization, automated tests, GitLab CI/CD pipeline and VM deployment.
-
-**Stack:** Node.js · Express · PostgreSQL · Docker · GitLab CI/CD · Nginx · SonarQube
-**Results:** team of 6 · operational CI/CD pipeline · automated deployment to a VM
-**Documentation:** [project presentation (PDF)](docs/presentation-projet-web.pdf)
-
-### 🔹 Cyber Risk Analysis with AI and Big Data
-*Research project — UCBL*
-
-Study combining Big Data and generative AI for cyber
-threat analysis, moving from a reactive approach to a proactive detection and
-decision-support method.
-
-**Stack:** Python · RAG · LLM · Big Data
-**Documentation:** [literature review, my contribution (PDF)](docs/revue-litterature-ia-cyber.pdf)
-
-> My personal projects and ongoing experiments are progressively versioned on this
-> GitHub profile.
-
-## Experience
-
-### Final-year internship — Procurement Management System
-**Air Algérie (IT Department) · February 2024 – June 2024**
-
-Design and development of an internal procurement management application, from
-business requirements analysis through deployment and validation with the IT team.
-
-- Analysis & design: business requirements gathering, application design
-- Full-stack development: Java EE/JSF backend on Payara server, SQL Server database
-- Build & integration: build automation with Maven, early integration pipeline
-  components; part of the deployment remained manual
-- Versioning: Git for team version control
-- Follow-up: technical documentation, testing, fixes and validation with the IT team
-
-`Java EE` `JSF` `Maven` `Payara` `SQL Server` `Git`
-
-**Documentation:** [full internship report (PDF)](docs/rapport-stage-air-algerie.pdf)
-
-## Academic Background
-
-| Period | Program | Institution |
-|---|---|---|
-| 2026 → 2027 | Master 2 — admission in progress / planned continuation (Systems, Networks, Security) | Université Claude Bernard Lyon 1 |
-| 2025 – 2026 | Master 1 Computer Science | Université Claude Bernard Lyon 1 |
-| 2024 – 2025 | Master 1 Networks and Distributed Systems | USTHB |
-| 2021 – 2024 | Bachelor's in Information Systems & Software Engineering | USTHB |
-
-*The Master 1 in Networks (USTHB) was completed before moving to Lyon 1; the
-Master 1 in Computer Science at Lyon 1 allowed a transition into the French
-university system ahead of the Master 2.*
-
-<br>
-
----
-
-<div align="center">
-
-📩 [nacer.rdj@gmail.com](mailto:nacer.rdj@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/nacer-redjah) · 🌐 [Portfolio](https://nacer-redjah-portfolio.netlify.app)
+**Interested in infrastructure, automation or DevOps internships?**  
+[Let's connect on LinkedIn](https://www.linkedin.com/in/nacer-redjah) or [get in touch by email](mailto:nacer.rdj@gmail.com).
 
 </div>
